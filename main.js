@@ -42,6 +42,7 @@ stopBtn.addEventListener('click', () => {
 })
 
 resetBtn.addEventListener('click', () => {
+    clearInterval(intervalTimer);
     stop_watch.innerHTML = '00 : 00 : 00 : 00';
     hours = 0;
     minutes = 0;
